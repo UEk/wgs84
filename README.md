@@ -24,6 +24,23 @@ This library is specialized for _local coordinates_ (e.g., within a city or a lo
 npm install micro-wgs84
 ```
 
+### Version history
+
+## Installation & Module Support
+
+This package is available in two active major versions, depending on your project's module system:
+
+| Version             | Module System                   | Node.js Requirement |
+| :------------------ | :------------------------------ | :------------------ |
+| **`v2.x` (Latest)** | **ES Modules (ESM)** (`import`) | Node.js 12.17+      |
+| **`v1.x` (Legacy)** | **CommonJS (CJS)** (`require`)  | Node.js 10+         |
+
+---
+
+### v2.x (ESM – Recommended)
+
+Designed for modern environments. Requires `"type": "module"` in your `package.json` or an ESM-compatible bundler.
+
 ## Usage
 
 ```typescript

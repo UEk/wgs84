@@ -1,6 +1,6 @@
 {
     "name": "micro-wgs84",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "description": "Minimal library for computing small distances between WGS84 coordinates using a flat earth approximation.",
     "author": "Ulrik E.",
     "license": "MIT",
