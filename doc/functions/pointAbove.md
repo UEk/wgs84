@@ -8,7 +8,7 @@
 
 > **pointAbove**(`origin`, `dH`): [`Point`](../interfaces/Point.md)
 
-Defined in: [index.ts:131](https://github.com/UEk/wgs84/blob/3a41bc590be2ab8bfbb1ded3a3e979e491c2dcbe/src/index.ts#L131)
+Defined in: [index.ts:131](https://github.com/UEk/wgs84/blob/f110cb6a7042eafd234196b063dba556e93a5481/src/index.ts#L131)
 
 Gives a new point at a height dH above the current point
 will throw for impossible input

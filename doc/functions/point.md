@@ -8,7 +8,7 @@
 
 > **point**(`lat`, `lon`, `height?`): [`Point`](../interfaces/Point.md)
 
-Defined in: [index.ts:18](https://github.com/UEk/wgs84/blob/3a41bc590be2ab8bfbb1ded3a3e979e491c2dcbe/src/index.ts#L18)
+Defined in: [index.ts:18](https://github.com/UEk/wgs84/blob/f110cb6a7042eafd234196b063dba556e93a5481/src/index.ts#L18)
 
 creates a GeoJSON Point
 will throw for impossible input

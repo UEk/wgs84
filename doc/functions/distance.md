@@ -8,7 +8,7 @@
 
 > **distance**(`origin`, `target`): `number`
 
-Defined in: [index.ts:59](https://github.com/UEk/wgs84/blob/3a41bc590be2ab8bfbb1ded3a3e979e491c2dcbe/src/index.ts#L59)
+Defined in: [index.ts:59](https://github.com/UEk/wgs84/blob/f110cb6a7042eafd234196b063dba556e93a5481/src/index.ts#L59)
 
 Calculates the distance in meters between origin and target
 Will take height into consideration, if given for both points
