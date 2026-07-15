@@ -10,7 +10,7 @@
         "test": "test"
     },
     "files": ["dist", "doc", "README.md", "LICENSE"],
-    "type": "commonjs",
+    "type": "module",
     "scripts": {
         "audit": "npm audit --registry=https://registry.npmjs.org",
         "lint": "npx eslint .",

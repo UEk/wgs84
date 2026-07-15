@@ -1,17 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
-exports.point = point;
-exports.bearing = bearing;
-exports.distance = distance;
-exports.distanceEast = distanceEast;
-exports.distanceNorth = distanceNorth;
-exports.distanceUp = distanceUp;
-exports.pointAbove = pointAbove;
-exports.pointEastOf = pointEastOf;
-exports.pointNorthOf = pointNorthOf;
-exports.R1 = R1;
-exports.R2 = R2;
-function point(lat, lon, height) {
+export function point(lat, lon, height) {
     const result = height
         ? { coordinates: [lon, lat, height], type: 'Point' }
         : { coordinates: [lon, lat], type: 'Point' };
@@ -21,13 +8,13 @@ function point(lat, lon, height) {
 const R = 6378.137 * 1000;
 const f = 1 / 298.257_223_563;
 const eSquared = f * (2 - f);
-function bearing(origin, target) {
+export function bearing(origin, target) {
     validCoord(origin);
     validCoord(target);
     return ((radToDeg(Math.atan2(distanceEast(origin, target), distanceNorth(origin, target))) + 360) %
         360);
 }
-function distance(origin, target) {
+export function distance(origin, target) {
     if (origin.coordinates.length === 2 || target.coordinates.length === 2) {
         return Math.hypot(distanceNorth(origin, target), distanceEast(origin, target));
     }
@@ -38,7 +25,7 @@ function distance(origin, target) {
         throw new Error('Inputs are not GeoJSON Points.');
     }
 }
-function distanceEast(origin, target) {
+export function distanceEast(origin, target) {
     validCoord(origin);
     validCoord(target);
     const originLat = degToRad(origin.coordinates[1]);
@@ -53,14 +40,14 @@ function distanceEast(origin, target) {
     }
     return R2(origin) * Math.cos(originLat) * deltaAngle;
 }
-function distanceNorth(origin, target) {
+export function distanceNorth(origin, target) {
     validCoord(origin);
     validCoord(target);
     const originLat = degToRad(origin.coordinates[1]);
     const targetLat = degToRad(target.coordinates[1]);
     return R1(origin) * (targetLat - originLat);
 }
-function distanceUp(origin, target) {
+export function distanceUp(origin, target) {
     if (origin.coordinates.length === 3 && target.coordinates.length === 3) {
         return target.coordinates[2] - origin.coordinates[2];
     }
@@ -68,14 +55,14 @@ function distanceUp(origin, target) {
         throw new Error('Input is not GeoJSON Point with height.');
     }
 }
-function pointAbove(origin, dH) {
+export function pointAbove(origin, dH) {
     validCoord(origin);
     return {
         coordinates: [origin.coordinates[0], origin.coordinates[1], origin.coordinates[2] + dH],
         type: 'Point'
     };
 }
-function pointEastOf(origin, dE) {
+export function pointEastOf(origin, dE) {
     validCoord(origin);
     const lat = origin.coordinates[1];
     let lon = radToDeg(degToRad(origin.coordinates[0]) + dE / (R2(origin) * Math.cos(degToRad(lat))));
@@ -93,7 +80,7 @@ function pointEastOf(origin, dE) {
         return { coordinates: [lon, lat], type: 'Point' };
     }
 }
-function pointNorthOf(origin, dN) {
+export function pointNorthOf(origin, dN) {
     validCoord(origin);
     const lon = origin.coordinates[0];
     const lat = radToDeg(degToRad(origin.coordinates[1]) + dN / R1(origin));
@@ -108,14 +95,14 @@ function pointNorthOf(origin, dN) {
     validCoord(result);
     return result;
 }
-function R1(position) {
+export function R1(position) {
     validCoord(position);
     const lat = degToRad(position.coordinates[1]);
     const sinLat = Math.sin(lat);
     const commonTerm = 1 - eSquared * sinLat * sinLat;
     return (R * (1 - eSquared)) / (commonTerm * Math.sqrt(commonTerm));
 }
-function R2(position) {
+export function R2(position) {
     validCoord(position);
     const lat = degToRad(position.coordinates[1]);
     const sinLat = Math.sin(lat);

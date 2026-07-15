@@ -13,3 +13,4 @@ export declare function pointEastOf(origin: Point, dE: number): Point;
 export declare function pointNorthOf(origin: Point, dN: number): Point;
 export declare function R1(position: Point): number;
 export declare function R2(position: Point): number;
+//# sourceMappingURL=index.d.ts.map
