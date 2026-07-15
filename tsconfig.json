@@ -1,25 +1,25 @@
 {
-  "compilerOptions": {
-    "target": "ES2022",
-    "module": "NodeNext",
-    "declaration": true,
-    "lib": ["ES2022", "dom"],
-    "moduleResolution": "NodeNext",
-    "declarationMap": true,
-    "rootDir": "src",
-    "outDir": "dist",
-    "noImplicitAny": true,
-    "sourceMap": true,
-    "removeComments": true,
-    "verbatimModuleSyntax": true,  
-    "esModuleInterop": true,
-    "resolveJsonModule": true,
-    "strict": true,
-    "noEmitOnError": true,
-    "noFallthroughCasesInSwitch": true,
-    "noImplicitReturns": true,
-    "types": ["node"]
-  },
-  "include": ["src/**/*"],
-  "exclude": ["node_modules", "dist", "coverage", "test", "example"]
+    "compilerOptions": {
+        "target": "ES2022",
+        "module": "NodeNext",
+        "declaration": true,
+        "lib": ["ES2022", "dom"],
+        "moduleResolution": "NodeNext",
+        "declarationMap": true,
+        "rootDir": "src",
+        "outDir": "dist",
+        "noImplicitAny": true,
+        "sourceMap": true,
+        "removeComments": true,
+        "verbatimModuleSyntax": true,
+        "esModuleInterop": true,
+        "resolveJsonModule": true,
+        "strict": true,
+        "noEmitOnError": true,
+        "noFallthroughCasesInSwitch": true,
+        "noImplicitReturns": true,
+        "types": ["node"]
+    },
+    "include": ["src/**/*"],
+    "exclude": ["node_modules", "dist", "coverage", "test", "example"]
 }
