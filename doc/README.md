@@ -19,7 +19,7 @@ This library is specialized for _local coordinates_ (e.g., within a city or a lo
 - 🚀 **Ultra-fast:** Mathematical calculations based on [Ed Williams' Aviation Formulary](https://edwilliams.org/avform147.htm#flat).
 - 🎯 **High Precision:** Accuracy down to ~1 cm for local approximations.
 - 📦 **Zero Dependencies:** No bloat, tiny bundle size.
-- 🔷 **TypeScript Native:** Built with TS 6.0, providing full type safety and GeoJSON `Point` compatibility.
+- 🔷 **TypeScript Native:** Built with TS 7.1, providing full type safety and GeoJSON `Point` compatibility.
 - 🌐 **Modern ESM/CommonJS:** Works in Node.js, Browsers, Deno, and Edge functions.
 
 ## Installation
