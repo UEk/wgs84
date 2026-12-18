@@ -1,6 +1,6 @@
 {
     "name": "micro-wgs84",
-    "version": "2.0.0",
+    "version": "2.0.1",
     "description": "Minimal library for computing small distances between WGS84 coordinates using a flat earth approximation.",
     "author": "Ulrik E.",
     "license": "MIT",
@@ -9,7 +9,12 @@
         "doc": "doc",
         "test": "test"
     },
-    "files": ["dist", "doc", "README.md", "LICENSE"],
+    "files": [
+        "dist",
+        "doc",
+        "README.md",
+        "LICENSE"
+    ],
     "type": "module",
     "scripts": {
         "audit": "npm audit --registry=https://registry.npmjs.org",
@@ -23,25 +28,21 @@
         "test": "vitest run --coverage",
         "test:watch": "vitest",
         "run_example": "npx tsx example/index.ts",
-        "type_doc": "npx typedoc --plugin typedoc-plugin-markdown --out doc src/index.ts --excludeNotDocumented",
-        "prepublishOnly": "npm run clean && npm run build && npm run type_doc && npm run test"
+        "prepublishOnly": "npm run clean && npm run build && npm run test"
     },
     "devDependencies": {
         "@eslint/js": "^10.0.1",
         "@types/geojson": "^7946.0.16",
-        "@types/node": "^25.6.0",
-        "@vitest/coverage-v8": "^4.1.4",
-        "eslint": "^10.2.1",
-        "eslint-plugin-perfectionist": "^5.9.0",
-        "globals": "^17.5.0",
-        "prettier": "^3.8.3",
+        "@types/node": "^25.9.13",
+        "@vitest/coverage-v8": "^4.1.12",
+        "eslint": "^10.17.0",
+        "eslint-plugin-perfectionist": "^5.14.0",
+        "globals": "^17.15.0",
+        "prettier": "^3.10.3",
         "shx": "^0.4.0",
-        "tsx": "^4.21.0",
-        "typedoc": "^0.28.19",
-        "typedoc-plugin-markdown": "^4.11.0",
-        "typescript": "^6.0.3",
-        "typescript-eslint": "^8.58.2",
-        "vitest": "^4.1.4"
+        "tsx": "^4.23.16",
+        "typescript": "^7.1.2",
+        "vitest": "^4.1.12"
     },
     "types": "./dist/index.d.ts",
     "repository": {
@@ -52,5 +53,10 @@
         "url": "https://github.com/UEk/wgs84/issues"
     },
     "homepage": "https://github.com/UEk/wgs84#readme",
-    "keywords": ["wgs84", "geojson", "latitude", "longitude"]
+    "keywords": [
+        "wgs84",
+        "geojson",
+        "latitude",
+        "longitude"
+    ]
 }
